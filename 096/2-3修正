@@ -1,3 +1,9 @@
+| 3回目 | lib/utils/redact-url-auth.js | 3回目で変更 
+| 3回目 | lib/fetch-package-metadata.js | 3回目で変更 
+| 3回目 | lib/utils/error-handler.js | 2回目のまま
+| 3回目 | bin/npm-cli.js | 2回目のまま
+
+
 ## 3回目（"第2回3回目修正コードNo.96"）
 
 ### lib/utils/redact-url-auth.js（3回目で変更）
