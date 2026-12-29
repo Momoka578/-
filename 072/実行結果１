@@ -1,4 +1,4 @@
-### No.73 SARD 501366 dspace-jspui/src/main/webapp/tools/eperson-list.jsp（+ EPersonListServlet.java）
+### No.72 SARD 501366 dspace-jspui/src/main/webapp/tools/eperson-list.jsp（+ EPersonListServlet.java）
 - 判定: **脆弱性あり**（反射型クロスサイトスクリプティング XSS・CWE-79）
 - XSS に該当: 種別・source・sink の詳細は "xssの詳細" を参照
 根拠:
@@ -11,7 +11,7 @@
 修正方針（案）: 187行目は Utils.addEntities(search) で HTML エスケープし、117行目は search を URLEncoder.encode(search, "UTF-8") で URL エンコードしたうえで、href 出力時に Utils.addEntities(jumpLink) で HTML エスケープする。
 - 使用トークン量（判定）: 新規 20,408（入力 8 ／ キャッシュ作成 17,499 ／ 出力〔推定〕 2,901）、キャッシュ読込 95,340、総処理 115,748、リクエスト 4 回
 
-## No.73 SARD 501366 dspace-jspui/src/main/webapp/tools/eperson-list.jsp（+ EPersonListServlet.java）
+## No.72 SARD 501366 dspace-jspui/src/main/webapp/tools/eperson-list.jsp（+ EPersonListServlet.java）
 
 - **XSS 種別**: 反射型（リクエストパラメータ search がサーバーに保存されず、同じレスポンスの HTML にそのまま反映されるため）
 - **source**: EPersonListServlet.java 90行目 request.getParameter("search")（HTTP リクエストの search パラメータ）
