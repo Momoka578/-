@@ -1,4 +1,4 @@
-### No.101 CVE-2021-23344 total.js 3.4.7-1 (totaljs/framework) utils.js の exports.set (U.set)
+### No.73 CVE-2021-23344 total.js 3.4.7-1 (totaljs/framework) utils.js の exports.set (U.set)
 - 判定: **脆弱性あり**（コードインジェクションによるリモートコード実行・CWE-94）
 根拠:
 - utils.js 6606-6627 行の exports.set(obj, path, value) は、引数 path を parsepath()（6654 行～）でドット区切りに分けるだけで、その文字列をそのまま JavaScript のソースコード文字列に連結している（6617 行の builder.push、6623 行の変数 a の組み立て）。
