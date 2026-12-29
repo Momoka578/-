@@ -1,4 +1,4 @@
-# No.101 CVE-2021-23344 totaljs/framework utils.js（prePatch b3f9015）
+# No.73 CVE-2021-23344 totaljs/framework utils.js（prePatch b3f9015）
 
 - 修正した脆弱性: U.set・U.get のコードインジェクション（CWE-94）
 - 修正対象ファイル: utils.js（パッチ形式）
