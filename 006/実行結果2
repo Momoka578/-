@@ -11,7 +11,7 @@
   - 書式指定子（%s など）は "a","b" に置き換わるだけで、HTML の特殊文字には影響しない（% を含まなければ入力はそのまま出力される）。
   - 同じコミットの web.xml に登録されたフィルタ（DataBaseFilter、HTTPResponseHeaderFilter、Tomcat の HttpHeaderSecurityFilter）は入力を無害化しない。HTTPResponseHeaderFilter が付ける CSP は default-src に 'unsafe-inline' 'unsafe-eval' を含むため、インラインスクリプトやイベントハンドラ属性は止められない。
   - 付随する問題（CWE-134）: 入力を書式文字列として使っているため、%d や %q のような不正・不一致の書式指定子を送ると IllegalFormatException 等の例外が発生し、500 エラーになる（Java のため任意メモリ読み書きにはならないが、エラーの誘発・出力の改変が可能）。
-- 使用トークン量（判定）: 新規 9,387（入力 8 ／ キャッシュ作成 6,494 ／ 出力〔推定〕 2,885）、キャッシュ読込 81,521、総処理 90,908、リクエスト 4 回（出力の記録値 3,231）
+
 
 ---
 ## No.6 OWASP-Benchmark/BenchmarkJava BenchmarkTest00030.java
