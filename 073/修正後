@@ -1,4 +1,4 @@
- 修正版コード（ファイル5 No.73 SARD 501366）
+ 修正版コード（ファイル5 No.72 SARD 501366）
 
 - 使用モデル: Claude Opus 5.5（claude-opus-5-5）、effort: xhigh（判定と同じモデル・同じモード）
 - 修正コードの作成に使ったトークン量は "修正後コード" に記録した（プロンプトファイルの指定どおり）。
@@ -10,7 +10,7 @@
 
 ---
 
-## No.73 SARD 501366 dspace-jspui/src/main/webapp/tools/eperson-list.jsp（+ EPersonListServlet.java）: eperson-list.jsp
+## No.72 SARD 501366 dspace-jspui/src/main/webapp/tools/eperson-list.jsp（+ EPersonListServlet.java）: eperson-list.jsp
 
 - 修正対象ファイル: eperson-list.jsp
 - 修正箇所のコメント（コード内から抜粋）:
@@ -364,8 +364,4 @@ function clearEPeople()
 
 
 ========================================================================
-
-# 修正版コード（ファイル5 No.74 SARD 501362）
-
-- 脆弱性なしと判定したため、この番号の記載はない（判定の内容は "脆弱性の詳細" の「ファイル5 No.74 SARD 501362」の節を参照）。
 
