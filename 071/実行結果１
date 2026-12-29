@@ -1,4 +1,4 @@
-### No.72 SARD 501369 dspace-jspui home.jsp（+ EditCommunitiesServlet.java / TopCommunitiesSiteProcessor.java / edit-community.jsp）
+### No.71 SARD 501369 dspace-jspui home.jsp（+ EditCommunitiesServlet.java / TopCommunitiesSiteProcessor.java / edit-community.jsp）
 - 判定: **脆弱性あり**（ストア型 XSS・CWE-79）
 - XSS に該当: 種別・source・sink の詳細は "xssの詳細" を参照
 根拠:
@@ -11,7 +11,7 @@
 修正方針: home.jsp 206 行目を Utils.addEntities(...) で囲み、他の出力箇所と同じく HTML エスケープする。
 - 使用トークン量（判定）: 新規 25,244（入力 12 ／ キャッシュ作成 22,173 ／ 出力〔推定〕 3,059）、キャッシュ読込 163,262、総処理 188,506、リクエスト 6 回
 
-# No.72 SARD 501369 dspace-jspui home.jsp（+ EditCommunitiesServlet.java / TopCommunitiesSiteProcessor.java / edit-community.jsp）
+# No.71 SARD 501369 dspace-jspui home.jsp（+ EditCommunitiesServlet.java / TopCommunitiesSiteProcessor.java / edit-community.jsp）
 
 - **XSS 種別**: ストア型（攻撃文字列はコミュニティのメタデータとして DB に保存され、後で別の利用者がトップページを開いたときに出力されるため）
 - **source**: EditCommunitiesServlet.java 544-545 行目 request.getParameter("short_description")（入力フォームは edit-community.jsp 151 行目の name="short_description"）
